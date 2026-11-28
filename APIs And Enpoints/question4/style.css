@@ -1,0 +1,40 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    margin: 30px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    border: 1px solid gray;
+    padding: 25px;
+    width: 200px;
+    border-radius: 10px;
+    background-color: lightblue;
+}
+
+#warning {
+    color: red;
+    font-weight: bold;
+}
+
+/* Skeleton loading effect */
+.skeleton {
+    background-color: lightgray;
+    color: transparent;
+    border-radius: 5px;
+    animation: blink 1s infinite;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.4;
+    }
+}
