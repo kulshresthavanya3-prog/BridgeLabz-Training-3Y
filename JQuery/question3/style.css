@@ -1,0 +1,32 @@
+
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+
+.faq-item {
+    border: 1px solid gray;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+/* Answer hidden by default */
+.answer {
+    display: none;
+}
+
+/* Hover on question */
+.question:hover {
+    color: blue;
+    cursor: pointer;
+}
+
+/* Focus on input */
+.highlight {
+    background-color: lightyellow;
+}
+
+input {
+    padding: 8px;
+    margin-top: 10px;
+}
