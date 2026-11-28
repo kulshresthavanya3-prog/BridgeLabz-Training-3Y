@@ -1,0 +1,45 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.product {
+    border: 1px solid black;
+    padding: 20px;
+    width: 200px;
+    background-color: white;
+    cursor: pointer;
+}
+
+/* 1. Highlight selected product */
+.highlight {
+    background-color: lightblue;
+}
+
+/* 2. Show details on hover */
+.details {
+    display: none;
+}
+
+.product:hover .details {
+    display: block;
+}
+
+/* 3. Favorite selected class */
+.selected {
+    color: red;
+    font-weight: bold;
+}
+
+/* 4. Attribute selector for discounts */
+.product[data-discount] {
+    border: 2px solid green;
+    background-color: lightyellow;
+}
