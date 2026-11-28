@@ -1,0 +1,34 @@
+
+body {
+    font-family: Arial;
+    margin: 30px;
+}
+
+select {
+    padding: 8px;
+    margin: 10px;
+}
+
+li {
+    border: 1px solid gray;
+    padding: 12px;
+    margin: 10px;
+    width: 350px;
+    list-style: none;
+}
+
+.low {
+    color: green;
+}
+
+.medium {
+    color: orange;
+}
+
+.high {
+    color: red;
+}
+
+#error {
+    color: red;
+}
