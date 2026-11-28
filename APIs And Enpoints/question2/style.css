@@ -1,0 +1,36 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+    margin: 30px;
+}
+
+.employee {
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 10px auto;
+    width: 350px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 8px;
+}
+
+.active {
+    color: green;
+    font-weight: bold;
+}
+
+.inactive {
+    color: red;
+    font-weight: bold;
+}
+
+button {
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+#error {
+    color: red;
+}
