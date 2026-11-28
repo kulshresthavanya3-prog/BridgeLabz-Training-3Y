@@ -1,0 +1,36 @@
+
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    width: 300px;
+    margin-bottom: 20px;
+}
+
+#loading {
+    display: none;
+    color: blue;
+}
+
+#results {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    border: 1px solid gray;
+    padding: 15px;
+    width: 200px;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
